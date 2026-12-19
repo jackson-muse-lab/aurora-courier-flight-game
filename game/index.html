@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurora Courier — Ring Run</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #101c33; overflow: hidden; }
+  #game { display: block; width: 100vw; height: 100vh; cursor: crosshair; }
+  #fallback { color: #dfe9ff; font: 16px/1.5 system-ui, sans-serif; padding: 2rem; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<noscript><p id="fallback">Aurora Courier needs JavaScript enabled to fly.</p></noscript>
+<script src="game.js"></script>
+</body>
+</html>
